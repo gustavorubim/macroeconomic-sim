@@ -11,6 +11,7 @@ setup(
         "scipy",
         "pandas",
         "pandas_datareader",
+        "statsmodels",
         "matplotlib",
         "seaborn",
         "pymc",

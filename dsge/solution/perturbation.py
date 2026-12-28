@@ -527,7 +527,6 @@ class PerturbationSolver(BaseSolver):
             for var, val in ss_values.items():
                 logger.debug(f"{var}: {val}")
         
-        try:
             # Linearize model
             logger.info("Linearizing model...")
             A, B, C, D = self.linearize_model(states, controls, equations, ss_values)
